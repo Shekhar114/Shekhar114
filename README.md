@@ -1,16 +1,62 @@
-## Hi there 👋
+# 👋 Hi, I'm Chandra Shakhar  
 
-<!--
-**Shekhar114/Shekhar114** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Java Developer | Web Application Developer**  
+🌱 Currently learning **Spring Boot & DevOps**  
+🚀 Passionate about building real-world Java applications  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- **Languages:** Java  
+- **Web:** JSP, Servlets, HTML, CSS, Bootstrap  
+- **Backend:** Hibernate, JPA  
+- **Database:** MySQL  
+- **Tools:** Git, GitHub, Eclipse, Maven, Tomcat  
+
+---
+
+## 🔥 Projects
+### 🟢 Cashify Web Application
+- Buy & Sell used devices  
+- User & Admin Dashboard  
+- Product Management  
+- Payment Gateway Integration  
+
+**Tech:** Java, JSP, Hibernate, MySQL  
+
+---
+
+### 🟢 Razorpay Payment Integration
+- Secure online payments  
+- Order creation & verification  
+- Real-time payment status  
+
+**Tech:** Java, JSP, Razorpay API  
+
+---
+
+### 🟢 User Management System
+- User Login & Registration  
+- Role Based Access (Admin/User)  
+- Session Management  
+
+**Tech:** JSP, Servlets, Hibernate  
+
+---
+
+## 📘 Java Practice
+- WAJP Programs  
+- String & Array Problems  
+- OOP Concepts  
+- Interview-based Java questions  
+
+---
+
+## 📫 Connect With Me
+- 📍 India  
+- 💼 LinkedIn: https://www.linkedin.com/in/chandra-shekhar-62950927a/ 
+- 📧 Email: cd6388881581@gmail.com  
+
+---
+
+⭐ *If you like my projects, don’t forget to star the repositories!*  
